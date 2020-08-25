@@ -195,7 +195,7 @@ public class Main extends ListenerAdapter{
 ```
 Notice the adjusted imports and that builder.addEventListeners is now plural and that deploying is done with builder.build();
 
-	For our project, I chose to create a listeners directory and store all files there. You can choose to follow that structure, follow the guide’s all-in-one structure, or do it on your own. 
+For our project, I chose to create a listeners directory and store all files there. You can choose to follow that structure, follow the guide’s all-in-one structure, or do it on your own. 
 
-	In addition, our project uses a level of security to protect the token. In my code, there is a TokenLoader class which loads a text file containing the token. The token is read in at launch and ignored by git, keeping it offline and secure locally. If you need help with that, just ask!
+In addition, our project uses a level of security to protect the token. In my code, there is a TokenLoader class which loads a text file containing the token. The token is read in at launch and ignored by git, keeping it offline and secure locally. If you need help with that, just ask!
 
