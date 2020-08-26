@@ -57,7 +57,7 @@ public void onMessageReceived(MessageReceivedEvent event) {
    if (event.getAuthor().isBot() || !event.getMessage().getContentRaw().startsWith("$")) {
        return;
    }
-   String message = event.getMessage().getContentRaw();
+   String message = event.getMessage().getContentRaw().substring(1);
    if (message.equals("Hello")) {
        event.getChannel().sendMessage("Hello!").queue();
    }
