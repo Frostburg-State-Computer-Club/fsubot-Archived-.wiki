@@ -9,10 +9,10 @@
 
 # Stage One: Copying the Repo
 1. Head over to #github-usernames and post your github username there. 
-2. Go to https://github.com/Insilvon/fsubot and clone the repo.
+2. Go to  https://github.com/Frostburg-State-Computer-Club/fsubot.git and clone the repo.
 * Click the green “Code” button and then copy the link in the “Clone with HTTPS” section. 
 * In a terminal, navigate to place you want to clone the repository to. 
-* Run git clone https://github.com/Insilvon/fsubot.git
+* Run git clone  https://github.com/Frostburg-State-Computer-Club/fsubot.git
 * CD into the newly created folder. 
 3. Create a new branch for your features.
 * The recommended format is feat/<your-username>
@@ -133,7 +133,7 @@ The bot won’t even start working by default unless it sees the “$” command
 * git push
 * (Then run the command that pops up in your terminal)
 12. Ask nicely for your code to be reviewed and merged. 
-* Go to https://github.com/Insilvon/fsubot/pulls after pushing your code to the repo.
+* Go to https://github.com/Frostburg-State-Computer-Club/fsubot/pulls after pushing your code to the repo.
 * Click “New Pull Request” on the right hand side.
 * Click the “Compare:master” button and choose your branch.
 * Submit the request.
