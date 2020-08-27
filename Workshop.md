@@ -8,16 +8,16 @@
 
 
 # Stage One: Copying the Repo
-1. Head over to #github-usernames and post your github username there. 
-2. Go to  https://github.com/Frostburg-State-Computer-Club/fsubot.git and clone the repo.
+1. Head over to `#github-usernames` and post your github username there. 
+2. Go to [https://github.com/Frostburg-State-Computer-Club/fsubot](https://github.com/Frostburg-State-Computer-Club/fsubot) and clone the repo.
 * Click the green “Code” button and then copy the link in the “Clone with HTTPS” section. 
 * In a terminal, navigate to place you want to clone the repository to. 
-* Run git clone  https://github.com/Frostburg-State-Computer-Club/fsubot.git
-* CD into the newly created folder. 
+* Run `git clone https://github.com/Frostburg-State-Computer-Club/fsubot.git`
+* `cd` into the newly created folder. 
 3. Create a new branch for your features.
-* The recommended format is feat/<your-username>
-* The command is git branch feat/<your-username>
-* Swap to the branch with git checkout feat/<your-username>
+* The recommended format is `feat/<your-username>`
+* The command is `git branch feat/<your-username>`
+* Swap to the branch with `git checkout feat/<your-username>`
 
 
 # Stage Two: Creating your own feature!
@@ -128,12 +128,12 @@ The bot won’t even start working by default unless it sees the “$” command
 
 11. Add, commit, and push your code to your branch on Github.
 * Navigate to your project folder
-* git add ./
-* git commit -m “<your cool commit message here>”
-* git push
+* `git add ./`
+* `git commit -m <your cool commit message here>`
+* `git push`
 * (Then run the command that pops up in your terminal)
 12. Ask nicely for your code to be reviewed and merged. 
-* Go to https://github.com/Frostburg-State-Computer-Club/fsubot/pulls after pushing your code to the repo.
+* Go to [https://github.com/Frostburg-State-Computer-Club/fsubot/pulls](https://github.com/Frostburg-State-Computer-Club/fsubot/pulls) after pushing your code to the repo.
 * Click “New Pull Request” on the right hand side.
 * Click the “Compare:master” button and choose your branch.
 * Submit the request.
@@ -146,11 +146,11 @@ The bot won’t even start working by default unless it sees the “$” command
 
 The guide that I based the project on was found here: 
 
-https://medium.com/discord-bots/making-a-basic-discord-bot-with-java-834949008c2b
+[https://medium.com/discord-bots/making-a-basic-discord-bot-with-java-834949008c2b](https://medium.com/discord-bots/making-a-basic-discord-bot-with-java-834949008c2b)
 
 
 ## Making the Discord-Side Bot
-The above guide does not share how to create your own discord app, which is required for the token. You can do that by going to https://discord.com/developers/applications and creating a new application. 
+The above guide does not share how to create your own discord app, which is required for the token. You can do that by going to [https://discord.com/developers/applications](https://discord.com/developers/applications) and creating a new application. 
 
 Under the “bots” sidebar, create a new bot for the application. You can copy the token there. 
 
